@@ -1,0 +1,10 @@
+{
+    "HOST": "0.0.0.0",
+    "PORT": 5001,
+    "DEBUG": true,
+    "json_entry_path": "D:\\test\\book_imgs\\json",
+    "OCR_HOST": "http://hnlib.ydzh.net:8010",
+    "OCR_USERNAME": "13874854711@139.com",
+    "OCR_TOKEN": "3acb3a0d-ecbb-410a-918d-fe6677e91b13",
+    "HANVON_HOST": "https://grain.library.hn.cn:8085/openapi"
+}
